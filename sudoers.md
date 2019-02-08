@@ -2,7 +2,7 @@ sudo権限はすべてのユーザに付与しないので、sudoersの設定を
 sudoを許可するユーザは[ここ参照](https://github.com/poeenn/SHIFT-stady/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E4%B8%80%E8%A6%A7)
 
 ## wheel
-sudoを許可するグループはデフォルトのwheelにする。
+sudoを許可するグループはデフォルトのwheelにする。  
 `%wheel  ALL=(ALL)       ALL`  
 
 ## ansible実行ユーザ制限

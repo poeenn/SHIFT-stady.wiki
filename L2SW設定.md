@@ -1,12 +1,12 @@
 SWで変更する設定値のみ記載する。  
 その他の機能は使用しないため、デフォルト値とする。
 
-# System > Management > System Information
+## System > Management > System Information
 * System Name  
 L2SW  
 その他デフォルト（空白）
 
-# System > Management > IP Configuration
+## System > Management > IP Configuration
 * Current Network Configuration Protocol（ラジオボタン）  
 ●Static IP Address 〇Dynamic IP Address(BOOTP) 〇Dynamic IP Address(DHCP)
 * IP Address  
@@ -18,7 +18,7 @@ L2SW
 * Management VLAN ID  
 20
 
-# System > Management > Time > Time Configuration
+## System > Management > Time > Time Configuration
 * Clock Source  
 ●Local 〇SNTP  
 とりあえずローカルにしておく。NTPサーバが必要であれば別途設定する。
@@ -27,7 +27,7 @@ L2SW
 * Time  
 いい感じに合わせる
 
-# Switching > Ports > Port Configuration
+## Switching > Ports > Port Configuration
 | Port | Description | Port Type | Admin Mode | Port Speed | Physical Status | Link Status | Link Trap | Maximum Frame Size(1518 to 9216) | MAC Address | PortList Bit Offset | ifindex |
 |------|-------------|-----------|------------|------------|-----------------|-------------|-----------|----------------------------------|-------------|---------------------|---------|
 | g1   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 1                   | 1       |
@@ -47,7 +47,7 @@ L2SW
 | g15  |             |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 15                  | 15      |
 | g16  |             |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 16                  | 16      |
 
-# Switching > VLAN > Basic > VLAN Configuration
+## Switching > VLAN > Basic > VLAN Configuration
 VLANID 1,2,3はデフォルトで設定されている。削除不可。  
 
 | VLAN ID | VLAN Name  | VLAN Type  |
@@ -58,7 +58,7 @@ VLANID 1,2,3はデフォルトで設定されている。削除不可。
 | 10      | internal   | Static     |
 | 20      | external   | Static     |
 
-# Switching > VLAN > Advanced > VLAN Membership
+## Switching > VLAN > Advanced > VLAN Membership
 以下の通り設定(Tにする)
 * VLAN1（デフォルト値） : 11-16  
 * VLAN10 : 1-5  

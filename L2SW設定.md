@@ -7,7 +7,8 @@ SWで変更する設定値のみ記載する。
 その他デフォルト（空白）
 
 ## System > Management > IP Configuration
-* Current Network Configuration Protocol（ラジオボタン）  
+* Current Network Configuration Protocol  
+設定はラジオボタン  
 `●Static IP Address 〇Dynamic IP Address(BOOTP) 〇Dynamic IP Address(DHCP)`  
 * IP Address  
 `192.168.20.253`

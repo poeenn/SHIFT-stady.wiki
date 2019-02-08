@@ -1,4 +1,4 @@
-# ホスト
+## ホスト
 ### サーバ設計
 * [ユーザ一覧](https://github.com/poeenn/SHIFT-stady/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E4%B8%80%E8%A6%A7)
 * [SSH](https://github.com/poeenn/SHIFT-stady/wiki/SSH)
@@ -9,9 +9,9 @@
 * [L2SW](https://github.com/poeenn/SHIFT-stady/wiki/L2SW%E8%A8%AD%E5%AE%9A)
 * [VLAN](https://github.com/poeenn/SHIFT-stady/wiki/VLAN)
 ---
-# OpenStackインスタンス
+## OpenStackインスタンス
 ---
-# Kubernetesインスタンス
+## Kubernetesインスタンス
 ---
 
 

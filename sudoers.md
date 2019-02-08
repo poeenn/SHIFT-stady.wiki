@@ -10,5 +10,5 @@ ansible実行ユーザは対話形式での入力をさせないためにsudoで
 `ansible ALL=(ALL) NOPASSWD:ALL`  
 
 sudoユーザ以外からスイッチさせないようにwheelグループに許可するコマンドを指定する。  
-`%wheel  ALL=/usr/bin/su - ansible`  
+`%wheel  ALL=(ALL) /usr/bin/su - ansible`  
 

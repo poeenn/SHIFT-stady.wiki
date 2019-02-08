@@ -3,29 +3,29 @@ SWで変更する設定値のみ記載する。
 
 ## System > Management > System Information
 * System Name  
-L2SW  
+`L2SW`  
 その他デフォルト（空白）
 
 ## System > Management > IP Configuration
 * Current Network Configuration Protocol（ラジオボタン）  
-●Static IP Address 〇Dynamic IP Address(BOOTP) 〇Dynamic IP Address(DHCP)
+`●Static IP Address 〇Dynamic IP Address(BOOTP) 〇Dynamic IP Address(DHCP)`  
 * IP Address  
-192.168.20.253
+`192.168.20.253`
 * Subnet Mask  
-255.255.255.0
+`255.255.255.0`
 * Default Gateway  
-空欄(空欄にできなければ192.168.20.254)
+`空欄(空欄にできなければ192.168.20.254)`
 * Management VLAN ID  
-20
+`20`
 
 ## System > Management > Time > Time Configuration
 * Clock Source  
-●Local 〇SNTP  
 とりあえずローカルにしておく。NTPサーバが必要であれば別途設定する。
+`●Local 〇SNTP`
 * Date  
-作業日
+`作業日`
 * Time  
-いい感じに合わせる
+`いい感じに合わせる`
 
 ## Switching > Ports > Port Configuration
 | Port | Description | Port Type | Admin Mode | Port Speed | Physical Status | Link Status | Link Trap | Maximum Frame Size(1518 to 9216) | MAC Address | PortList Bit Offset | ifindex |

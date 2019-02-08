@@ -10,6 +10,7 @@
 * [ユーザ一覧](https://github.com/poeenn/SHIFT-stady/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E4%B8%80%E8%A6%A7)
 * [SSH](https://github.com/poeenn/SHIFT-stady/wiki/SSH)
 * [sudoers](https://github.com/poeenn/SHIFT-stady/wiki/sudoers)
+* [pw](https://github.com/poeenn/memo/blob/master/%E5%85%AC%E9%96%8B%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E8%A8%AD%E8%A8%88/p%E3%81%AE%E8%A8%AD%E5%AE%9A.txt)
 
 ---
 ## OpenStackインスタンス

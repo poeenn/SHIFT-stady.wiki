@@ -20,7 +20,7 @@ SWで変更する設定値のみ記載する。
 
 ## System > Management > Time > Time Configuration
 * Clock Source  
-とりあえずローカルにしておく。NTPサーバが必要であれば別途設定する。
+とりあえずローカルにしておく。NTPサーバが必要であれば別途設定する。  
 `●Local 〇SNTP`
 * Date  
 `作業日`

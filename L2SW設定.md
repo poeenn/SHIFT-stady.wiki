@@ -59,7 +59,7 @@ VLANID 1,2,3はデフォルトで設定されている。削除不可。
 | 20      | external   | Static     |
 
 ## Switching > VLAN > Advanced > VLAN Membership
-以下の通り設定(Tにする)
+以下の通り設定(VLAN選んでTにする)
 * VLAN1（デフォルト値） : 11-16  
 * VLAN10 : 1-5  
 * VLAN20 : 6-10  

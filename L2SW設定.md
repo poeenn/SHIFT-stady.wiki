@@ -21,32 +21,60 @@ SWで変更する設定値のみ記載する。
 
 ## System > Management > Time > Time Configuration
 * Clock Source  
-とりあえずローカルにしておく。NTPサーバが必要であれば別途設定する。  
-`●Local 〇SNTP`
-* Date  
-`作業日`
-* Time  
-`いい感じに合わせる`
+NTPサーバを設定する。  
+`〇Local ●SNTP`
+
+## System > Management > Time > Time Configuration > SNTP Global Configuration
+* Client Mode  
+`〇Disable　●Unicast　〇Broadcast`  
+* Port  
+デフォルト  
+* Unicast Poll Interval
+デフォルト  
+* Broadcast Poll Interval
+デフォルト  
+* Unicast Poll Timeout
+デフォルト  
+* Unicast Poll Retry
+デフォルト  
+* Time Zone Name
+`JST`
+* Offset Hours
+`9`  
+* Offset Minutes
+デフォルト  
+
+## System > Management > Time > Time Configuration > SNTP Server Configuration
+* Server Type
+`IPv4`  
+* Address
+`10.0.10.253`  
+* Port
+デフォルト  
+* Priority
+デフォルト  
+* Version
+デフォルト  
 
 ## Switching > Ports > Port Configuration
-| Port | Description | Port Type | Admin Mode | Port Speed | Physical Status | Link Status | Link Trap | Maximum Frame Size(1518 to 9216) | MAC Address | PortList Bit Offset | ifindex |
-|------|-------------|-----------|------------|------------|-----------------|-------------|-----------|----------------------------------|-------------|---------------------|---------|
-| g1   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 1                   | 1       |
-| g2   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 2                   | 2       |
-| g3   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 3                   | 3       |
-| g4   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 4                   | 4       |
-| g5   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 5                   | 5       |
-| g6   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 6                   | 6       |
-| g7   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 7                   | 7       |
-| g8   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 8                   | 8       |
-| g9   |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 9                   | 9       |
-| g10  |             |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 10                  | 10      |
-| g11  |             |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 11                  | 11      |
-| g12  |             |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 12                  | 12      |
-| g13  |             |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 13                  | 13      |
-| g14  |             |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 14                  | 14      |
-| g15  |             |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 15                  | 15      |
-| g16  |             |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 16                  | 16      |
+| Port | Description      | Port Type | Admin Mode | Port Speed | Physical Status | Link Status | Link Trap | Maximum Frame Size(1518 to 9216) | MAC Address | PortList Bit Offset | ifindex |
+|------|------------------|-----------|------------|------------|-----------------|-------------|-----------|----------------------------------|-------------|---------------------|---------|
+| g1   | master000.shift  |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 1                   | 1       |
+| g2   | node001.shift    |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 2                   | 2       |
+| g3   | node002.shift    |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 3                   | 3       |
+| g4   | node003.shift    |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 4                   | 4       |
+| g5   | node004.shift    |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 5                   | 5       |
+| g6   | control000.shift |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 6                   | 6       |
+| g7   | compute001.shift |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 7                   | 7       |
+| g8   | compute002.shift |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 8                   | 8       |
+| g9   | compute003.shift |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 9                   | 9       |
+| g10  | compute004.shift |           | Enable     | Auto       |                 |             | Enable    | 1518                             | XXXX        | 10                  | 10      |
+| g11  |                  |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 11                  | 11      |
+| g12  |                  |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 12                  | 12      |
+| g13  |                  |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 13                  | 13      |
+| g14  |                  |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 14                  | 14      |
+| g15  |                  |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 15                  | 15      |
+| g16  |                  |           | disable    | Auto       |                 |             | Enable    | 1518                             | XXXX        | 16                  | 16      |
 
 ## Switching > VLAN > Basic > VLAN Configuration
 VLANID 1,2,3はデフォルトで設定されている。削除不可。  

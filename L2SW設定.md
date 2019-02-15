@@ -29,31 +29,31 @@ NTPサーバを設定する。
 `〇Disable　●Unicast　〇Broadcast`  
 * Port  
 デフォルト  
-* Unicast Poll Interval
+* Unicast Poll Interval  
 デフォルト  
-* Broadcast Poll Interval
+* Broadcast Poll Interval  
 デフォルト  
-* Unicast Poll Timeout
+* Unicast Poll Timeout  
 デフォルト  
-* Unicast Poll Retry
+* Unicast Poll Retry  
 デフォルト  
-* Time Zone Name
-`JST`
-* Offset Hours
+* Time Zone Name  
+`JST`  
+* Offset Hours  
 `9`  
-* Offset Minutes
+* Offset Minutes  
 デフォルト  
 
 ## System > Management > Time > Time Configuration > SNTP Server Configuration
-* Server Type
+* Server Type  
 `IPv4`  
-* Address
+* Address  
 `10.0.10.253`  
-* Port
+* Port  
 デフォルト  
-* Priority
+* Priority  
 デフォルト  
-* Version
+* Version  
 デフォルト  
 
 ## Switching > Ports > Port Configuration

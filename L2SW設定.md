@@ -1,4 +1,4 @@
-SWで変更する設定値のみ記載する。  
+変更する設定値のみ記載する。  
 その他の機能は使用しないため、デフォルト値とする。
 
 ## System > Management > System Information
